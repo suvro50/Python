@@ -1,9 +1,9 @@
 
-import heapq
+import heapq # heapq is a Priority Queue min heap
 
 def a_star(graph, start, goal, heuristic_function):
 
-    # Priprity Queue
+    # Priority Queue
     pq = []
 
     distances = {node: float('inf') for node in graph}  #inf =Infinity
@@ -80,6 +80,7 @@ graph = {
     'C': {'A': 4, 'B': 2, 'D': 3},
     'D': {'B': 6, 'C': 3}
 }
+
 
 start_node = 'A'
 goal_node = 'D'
